@@ -6,4 +6,4 @@
 
 ---
 
-> "Make it work, make it right, make it fast." — Kent Beck
+> "Move fast and break things. Then fix them faster." — Unknown
