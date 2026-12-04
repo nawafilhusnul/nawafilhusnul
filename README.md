@@ -6,4 +6,4 @@
 
 ---
 
-> "Walking on water and developing software are easy if both are frozen." — Unknown
+> "Debugging is twice as hard as writing the code." — Brian Kernighan
