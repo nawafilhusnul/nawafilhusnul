@@ -6,4 +6,4 @@
 
 ---
 
-> "The best error message is the one that never shows up." — Thomas Fuchs
+> "Any fool can write code that a computer can understand." — Martin Fowler
