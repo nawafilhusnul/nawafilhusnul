@@ -6,4 +6,4 @@
 
 ---
 
-> "Talk is cheap. Show me the code." — Linus Torvalds
+> "Programs must be written for people to read." — Abelson & Sussman
