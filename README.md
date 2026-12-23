@@ -6,4 +6,4 @@
 
 ---
 
-> "Any fool can write code that a computer can understand." — Martin Fowler
+> "In software, the best way to predict the future is to build it." — Alan Kay
