@@ -6,4 +6,4 @@
 
 ---
 
-> "In software, the best way to predict the future is to build it." — Alan Kay
+> "Walking on water and developing software are easy if both are frozen." — Unknown
