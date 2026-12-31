@@ -1,6 +1,6 @@
 ### 👋 Husnul
 
-<samp>Software Engineer • Banda Aceh</samp>
+<samp>Software Engineer • Jakarta</samp>
 
 <samp>Building things, breaking things, fixing them faster.</samp>
 
